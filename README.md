@@ -1,10 +1,10 @@
-# makefun-u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a-v2
+# makefun-u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a-varian2
 
 [![make.fun · u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
-[![rank](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/lightxa/makefun-u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a-v2/rank.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
-[![reward](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/lightxa/makefun-u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a-v2/reward.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
+[![rank](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/lightxa/makefun-u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a-varian2/rank.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
+[![reward](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/lightxa/makefun-u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a-varian2/reward.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
 
-Your cat just baptised the keyboard in coffee. Entrants write the one shameless sentence it would say about it, and a judge keeps the funniest.
+The Incident Report: a housecat files a deadpan incident report for the coffee on your keyboard, blaming an unsecured mug, a keyboard parked on its patrol route, and a human who left both unattended.
 
 ## Run it
 
