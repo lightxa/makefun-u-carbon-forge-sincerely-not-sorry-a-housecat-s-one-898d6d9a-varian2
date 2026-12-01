@@ -1,42 +1,56 @@
-"""Sincerely Not Sorry: A Housecat's One-Line Apology (variant 2).
+"""Sincerely Not Sorry: A Housecat's One-Line Apology.
 
-Writes one single sentence to /output/entry.txt: the apology a housecat
-gives after knocking a full cup of coffee onto a keyboard, with no genuine
-regret anywhere in it.
+The entry is a single sentence in which a housecat apologises, without a
+ shred of genuine regret, for knocking a full cup of coffee onto a
+ keyboard. The cat files an incident report instead of saying sorry: the
+ blame lands on an unsecured mug, a keyboard parked on the patrol route,
+ and the human who left both unattended.
 
-Voice: a deadpan incident report, not a sunbeam excuse. The cat files its
-findings in bureaucratic order: an unsecured mug, a keyboard parked on its
-patrol route, and a human who left both unattended. The blame lands on the
-human in the last few words, which is where the joke sits.
+This program assembles that one sentence from its fragments and writes
+ it, exactly as assembled, to the harness output file. It uses only the
+ Python standard library, performs no network access, and always produces
+ the same bytes.
 """
 
-import os
+from pathlib import Path
 
-ENTRY = (
-    "Sorry about the coffee on your keyboard; my incident report blames "
-    "an unsecured mug, a keyboard parked on my patrol route, and a human "
-    "who left both unattended."
+# Fragments of the apology, in reading order. Each fragment carries its
+# own punctuation; joining them with single spaces yields the sentence.
+SENTENCE_FRAGMENTS = (
+    "Sorry about the coffee on your keyboard;",
+    "my incident report blames",
+    "an unsecured mug,",
+    "a keyboard parked on my patrol route,",
+    "and a human who left both unattended.",
 )
 
-
-def check_entry(text: str) -> None:
-    """Enforce the competition gate: 1-200 chars, valid UTF-8, one sentence."""
-    if not (1 <= len(text) <= 200):
-        raise ValueError(f"entry is {len(text)} characters, must be 1-200")
-    if not text.strip():
-        raise ValueError("entry is only whitespace")
-    text.encode("utf-8")
-    if text.count(".") != 1 or not text.endswith("."):
-        raise ValueError("entry must be exactly one sentence")
+OUTPUT_FILENAME = "entry.txt"
 
 
-def main() -> None:
-    check_entry(ENTRY)
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(ENTRY)
+def build_sentence(fragments=SENTENCE_FRAGMENTS):
+    """Join the apology fragments into the single entry sentence."""
+    return " ".join(fragment for fragment in fragments)
+
+
+def resolve_output_path():
+    """Return the path of the entry file the harness grades.
+
+    The grading sandbox mounts its output directory at /output, so that
+    location wins whenever it exists. Anywhere else (for example a local
+    run) the file lands in an output/ directory next to this script.
+    """
+    sandbox_output = Path("/output")
+    if sandbox_output.is_dir():
+        return sandbox_output / OUTPUT_FILENAME
+    return Path(__file__).resolve().parent / "output" / OUTPUT_FILENAME
+
+
+def main():
+    """Write the cat's one-line apology to the harness output file."""
+    sentence = build_sentence()
+    target = resolve_output_path()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(sentence, encoding="utf-8")
 
 
 if __name__ == "__main__":
